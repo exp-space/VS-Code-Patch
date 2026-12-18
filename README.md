@@ -1,11 +1,7 @@
 # VS-Code-Patch
-Run at you own risk, or actually don't.
+Run at you own risk, or actually don't. GPT made. Tested by narrow usage only, mainly via working with large notebooks and some python files. Even the following is GPT:
 
-
-
-
-
-
+I've accumulated an extensive AI-generated patch for VS Code 1.148.0, primarily addressing notebook performance, UI defects, kernel lifecycle issues and redundant background operations. Most of the implementation has not been manually reviewed. This is not a release, a recommendation to execute it, or a contribution proposal. Some of the individually documented modifications may nevertheless be useful to people working on the codebase. Take whatever is useful and discard the rest.
 
 # VS Code 1.148.0 patch
 
