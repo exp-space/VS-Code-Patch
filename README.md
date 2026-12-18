@@ -158,6 +158,6 @@ The full LaTeX palette is registered natively. Override individual scopes using 
 
 `--no-extras` omits optional features and the Markdown grammar/palette integration; `--no-cell-metrics` omits the native hover implementation. `notebook.find.keepMarkdownEditing` and the first-cell clear scroll correction remain active without extras.
 
-## Source collection (V21)
+## Source collection
 
-`python3 vscode_1148_patch_final_21.py --collect-sources` creates the same read-only compressed source archive as the former standalone collector. Use `--collect-sources --help` for the collection options; `--include-settings` remains opt-in.
+`python3 vscode_1148_patch_final_22.py --collect-sources` creates the same read-only compressed source archive as the former standalone collector. Use `--collect-sources --help` for the collection options; `--include-settings` remains opt-in.
