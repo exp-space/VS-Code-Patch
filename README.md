@@ -2,7 +2,7 @@
 **Run at you own risk**, or actually **don't**. GPT made. Tested by narrow usage only, mainly via working with large notebooks and some python files.
 
 ## Some Features not mentioned below
-Multi-line find tool, always visible "edit cell" on hover toolbar, some cell drag/drop changes and maybe the most important: I can actually use VS code with large notebooks now. See code for some comments, by GPT. Everything to follow is GPT from now on:
+Multi-line find tool, always visible "edit cell" on hover toolbar, some cell drag/drop changes and maybe the most important: I can actually use VS code with large notebooks now. See code for some comments, by GPT. Everything to follow is GPT:
 
 I've accumulated an extensive AI-generated patch for VS Code 1.148.0, primarily addressing notebook performance, UI defects, kernel lifecycle issues and redundant background operations. Most of the implementation has not been manually reviewed. This is not a release, a recommendation to execute it, or a contribution proposal. Some of the individually documented modifications may nevertheless be useful to people working on the codebase. Take whatever is useful and discard the rest.
 
