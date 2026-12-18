@@ -1,5 +1,5 @@
 # VS-Code-Patch
-Run at you own risk, or actually don't. GPT made. Tested by narrow usage only, mainly via working with large notebooks and some python files.
+**Run at you own risk**, or actually **don't**. GPT made. Tested by narrow usage only, mainly via working with large notebooks and some python files.
 
 ## Some Features not mentioned below
 Multi-line find tool, always visible "edit cell" on hover toolbar, some cell drag/drop changes and maybe the most important: I can actually use VS code with large notebooks now. See code for some comments, by GPT. Everything to follow is GPT from now on:
